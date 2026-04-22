@@ -17,9 +17,11 @@ const FIELD_MAP = {
   'Parkview Field 2':  { locId: 29549652, posId: 17297740, duration: 75 },
   'Parkview Field 3':  { locId: 29549658, posId: 17297738, duration: 75 },
   'Parkview Field 4':  { locId: 29549663, posId: 17297741, duration: 90 },
-  'Twin Fields':       { locId: 17297885, posId: 17297741, duration: 90 },
-  'Innovation Field':  { locId: 18383678, posId: 17297738, duration: 75 },
-  'Innovation Fields': { locId: 18430419, posId: 17297738, duration: 75 },
+  'Twin Fields':                        { locId: 17297885, posId: 17297741, duration: 90 },
+  'Mayfield High School Twin Fields':   { locId: 17297885, posId: 17297741, duration: 90 },
+  'Innovation Field':                   { locId: 18383678, posId: 17297738, duration: 75 },
+  'Innovation Fields':                  { locId: 18430419, posId: 17297738, duration: 75 },
+  'Mayfield High School Innovation Field': { locId: 18383678, posId: 17297738, duration: 75 },
 };
 
 app.use(express.json());
